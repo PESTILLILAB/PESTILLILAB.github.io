@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-23",
  "owned": {
   "github": {
    "accounts": [
@@ -7,10 +7,10 @@
      "login": "pestillilab",
      "kind": "org",
      "followers": 10,
-     "repos": 11,
+     "repos": 12,
      "stars": 5,
      "forks": 17,
-     "active": 2,
+     "active": 3,
      "top": [
       {
        "name": "tacademia.hugo",
@@ -27,7 +27,7 @@
        "forks": 10,
        "issues": 0,
        "language": "JavaScript",
-       "pushed": "2026-11-09",
+       "pushed": "2026-11-16",
        "archived": false
       },
       {
@@ -66,7 +66,7 @@
      "repos": 270,
      "stars": 266,
      "forks": 339,
-     "active": 27,
+     "active": 28,
      "top": [
       {
        "name": "ezbids",
@@ -90,7 +90,7 @@
        "name": "docs",
        "stars": 19,
        "forks": 29,
-       "issues": 22,
+       "issues": 23,
        "language": "HTML",
        "pushed": "2026-07-09",
        "archived": false
@@ -147,11 +147,11 @@
     {
      "login": "francopestilli",
      "kind": "user",
-     "followers": 101,
-     "repos": 31,
+     "followers": 100,
+     "repos": 30,
      "stars": 62,
      "forks": 58,
-     "active": 4,
+     "active": 3,
      "top": [
       {
        "name": "life",
@@ -204,8 +204,8 @@
    "repos": 314,
    "stars": 352,
    "forks": 441,
-   "followers": 229,
-   "active": 34
+   "followers": 228,
+   "active": 35
   },
   "papers": {
    "total": 108,
@@ -231,7 +231,7 @@
    }
   },
   "citations": {
-   "total": 6424,
+   "total": 7178,
    "works": 432,
    "by_year": {
     "1999": 0,
@@ -242,23 +242,23 @@
     "2009": 0,
     "2010": 0,
     "2011": 0,
-    "2012": 65,
-    "2013": 62,
-    "2014": 84,
-    "2015": 144,
-    "2016": 178,
-    "2017": 259,
-    "2018": 276,
-    "2019": 347,
-    "2020": 383,
-    "2021": 564,
-    "2022": 514,
-    "2023": 543,
-    "2024": 763,
-    "2025": 973,
-    "2026": 1020
+    "2012": 74,
+    "2013": 58,
+    "2014": 99,
+    "2015": 154,
+    "2016": 189,
+    "2017": 280,
+    "2018": 283,
+    "2019": 372,
+    "2020": 399,
+    "2021": 592,
+    "2022": 562,
+    "2023": 590,
+    "2024": 846,
+    "2025": 1136,
+    "2026": 1281
    },
-   "h_index": 42
+   "h_index": 43
   }
  },
  "derived": {
@@ -268,15 +268,15 @@
      "login": "gamorosino",
      "name": "Gabriele Amorosino",
      "followers": 1,
-     "repos": 69,
+     "repos": 72,
      "stars": 2,
      "forks": 8,
-     "active": 54
+     "active": 57
     },
     {
      "login": "anibalsolon",
      "name": "Anibal S. Heinsfeld",
-     "followers": 207,
+     "followers": 204,
      "repos": 35,
      "stars": 59,
      "forks": 23,
@@ -384,11 +384,11 @@
     {
      "login": "DanNBullock",
      "name": "Daniel N. Bullock",
-     "followers": 30,
+     "followers": 31,
      "repos": 44,
      "stars": 23,
-     "forks": 29,
-     "active": 2
+     "forks": 32,
+     "active": 5
     },
     {
      "login": "fullstackneuro",
@@ -454,35 +454,35 @@
      "active": 18
     }
    ],
-   "repos": 468,
+   "repos": 471,
    "stars": 148,
-   "forks": 209,
-   "followers": 329,
-   "active": 91,
+   "forks": 212,
+   "followers": 327,
+   "active": 97,
    "people": 21
   },
   "citations": {
-   "total": 19322,
-   "works": 1239,
+   "total": 21148,
+   "works": 1237,
    "people": 27,
    "by_year": {
-    "2017": 440,
-    "2019": 737,
-    "2020": 1202,
-    "2021": 1564,
-    "2022": 1786,
-    "2023": 2043,
-    "2024": 2862,
-    "2025": 3148,
-    "2026": 2888,
+    "2017": 477,
+    "2019": 784,
+    "2020": 1268,
+    "2021": 1625,
+    "2022": 1892,
+    "2023": 2124,
+    "2024": 3040,
+    "2025": 3538,
+    "2026": 3528,
     "1998": 0,
     "2011": 0,
-    "2012": 135,
-    "2013": 223,
-    "2015": 331,
-    "2016": 361,
-    "2018": 556,
-    "2014": 239,
+    "2012": 143,
+    "2013": 240,
+    "2015": 351,
+    "2016": 391,
+    "2018": 615,
+    "2014": 248,
     "1973": 0,
     "1974": 0,
     "1976": 0,
@@ -518,53 +518,53 @@
    "top": [
     {
      "name": "Om Pandey",
-     "cited": 7994,
-     "works": 349
+     "cited": 8404,
+     "works": 347
     },
     {
      "name": "Anibal S. Heinsfeld",
-     "cited": 2437,
+     "cited": 2607,
      "works": 33
     },
     {
      "name": "Bradley Caron",
-     "cited": 1161,
+     "cited": 1460,
      "works": 71
     },
     {
      "name": "Lindsey Kitchell",
-     "cited": 998,
+     "cited": 1160,
      "works": 75
     },
     {
      "name": "Yiming Qian",
-     "cited": 964,
+     "cited": 1140,
      "works": 55
     },
     {
      "name": "Daniel N. Bullock",
-     "cited": 941,
+     "cited": 1005,
      "works": 73
     },
     {
-     "name": "Ilaria Sani",
-     "cited": 691,
-     "works": 59
-    },
-    {
      "name": "Marietjie Botes",
-     "cited": 672,
+     "cited": 825,
      "works": 91
     },
     {
+     "name": "Ilaria Sani",
+     "cited": 754,
+     "works": 59
+    },
+    {
      "name": "Sophia Vinci-Booher",
-     "cited": 562,
+     "cited": 639,
      "works": 77
     },
     {
      "name": "Josiah Leong",
-     "cited": 514,
-     "works": 39
+     "cited": 543,
+     "works": 38
     }
    ]
   }
