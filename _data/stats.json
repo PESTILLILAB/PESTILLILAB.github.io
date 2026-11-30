@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "owned": {
   "github": {
    "accounts": [
@@ -27,7 +27,7 @@
        "forks": 10,
        "issues": 0,
        "language": "JavaScript",
-       "pushed": "2026-11-16",
+       "pushed": "2026-11-23",
        "archived": false
       },
       {
@@ -63,18 +63,18 @@
      "login": "brainlife",
      "kind": "org",
      "followers": 108,
-     "repos": 270,
+     "repos": 273,
      "stars": 266,
-     "forks": 339,
-     "active": 28,
+     "forks": 353,
+     "active": 214,
      "top": [
       {
        "name": "ezbids",
        "stars": 32,
-       "forks": 21,
-       "issues": 30,
-       "language": "Vue",
-       "pushed": "2026-05-20",
+       "forks": 22,
+       "issues": 24,
+       "language": "Python",
+       "pushed": "2026-11-25",
        "archived": false
       },
       {
@@ -83,16 +83,16 @@
        "forks": 12,
        "issues": 5,
        "language": "MATLAB",
-       "pushed": "2020-12-16",
+       "pushed": "2026-11-25",
        "archived": false
       },
       {
        "name": "docs",
        "stars": 19,
-       "forks": 29,
+       "forks": 28,
        "issues": 23,
        "language": "HTML",
-       "pushed": "2026-07-09",
+       "pushed": "2026-11-26",
        "archived": false
       },
       {
@@ -101,7 +101,7 @@
        "forks": 13,
        "issues": 25,
        "language": "CSS",
-       "pushed": "2026-08-10",
+       "pushed": "2026-11-25",
        "archived": false
       },
       {
@@ -110,7 +110,7 @@
        "forks": 8,
        "issues": 6,
        "language": "Python",
-       "pushed": "2026-10-08",
+       "pushed": "2026-11-25",
        "archived": false
       }
      ]
@@ -201,11 +201,11 @@
      ]
     }
    ],
-   "repos": 314,
+   "repos": 317,
    "stars": 352,
-   "forks": 441,
+   "forks": 455,
    "followers": 228,
-   "active": 35
+   "active": 221
   },
   "papers": {
    "total": 108,
@@ -231,8 +231,8 @@
    }
   },
   "citations": {
-   "total": 7178,
-   "works": 432,
+   "total": 7109,
+   "works": 331,
    "by_year": {
     "1999": 0,
     "2004": 0,
@@ -243,20 +243,20 @@
     "2010": 0,
     "2011": 0,
     "2012": 74,
-    "2013": 58,
-    "2014": 99,
-    "2015": 154,
-    "2016": 189,
-    "2017": 280,
-    "2018": 283,
-    "2019": 372,
-    "2020": 399,
-    "2021": 592,
-    "2022": 562,
-    "2023": 590,
-    "2024": 846,
-    "2025": 1136,
-    "2026": 1281
+    "2013": 57,
+    "2014": 98,
+    "2015": 152,
+    "2016": 182,
+    "2017": 274,
+    "2018": 282,
+    "2019": 353,
+    "2020": 385,
+    "2021": 579,
+    "2022": 560,
+    "2023": 597,
+    "2024": 828,
+    "2025": 1124,
+    "2026": 1311
    },
    "h_index": 43
   }
@@ -268,10 +268,10 @@
      "login": "gamorosino",
      "name": "Gabriele Amorosino",
      "followers": 1,
-     "repos": 72,
+     "repos": 73,
      "stars": 2,
-     "forks": 8,
-     "active": 57
+     "forks": 62,
+     "active": 58
     },
     {
      "login": "anibalsolon",
@@ -279,8 +279,8 @@
      "followers": 204,
      "repos": 35,
      "stars": 59,
-     "forks": 23,
-     "active": 2
+     "forks": 28,
+     "active": 1
     },
     {
      "login": "Junebeomstics",
@@ -313,10 +313,10 @@
      "login": "SunaGuo",
      "name": "Sihang (Suna) Guo",
      "followers": 3,
-     "repos": 2,
+     "repos": 3,
      "stars": 0,
-     "forks": 2,
-     "active": 0
+     "forks": 3,
+     "active": 2
     },
     {
      "login": "aldensyi",
@@ -324,7 +324,7 @@
      "followers": 0,
      "repos": 4,
      "stars": 1,
-     "forks": 1,
+     "forks": 3,
      "active": 0
     },
     {
@@ -342,8 +342,8 @@
      "followers": 20,
      "repos": 56,
      "stars": 6,
-     "forks": 32,
-     "active": 0
+     "forks": 38,
+     "active": 5
     },
     {
      "login": "svincibo",
@@ -351,7 +351,7 @@
      "followers": 3,
      "repos": 29,
      "stars": 3,
-     "forks": 8,
+     "forks": 14,
      "active": 0
     },
     {
@@ -360,7 +360,7 @@
      "followers": 3,
      "repos": 3,
      "stars": 0,
-     "forks": 0,
+     "forks": 1,
      "active": 0
     },
     {
@@ -376,10 +376,10 @@
      "login": "bcmcpher",
      "name": "Brent C. McPherson",
      "followers": 12,
-     "repos": 18,
+     "repos": 19,
      "stars": 4,
-     "forks": 10,
-     "active": 4
+     "forks": 11,
+     "active": 6
     },
     {
      "login": "DanNBullock",
@@ -387,7 +387,7 @@
      "followers": 31,
      "repos": 44,
      "stars": 23,
-     "forks": 32,
+     "forks": 41,
      "active": 5
     },
     {
@@ -432,7 +432,7 @@
      "followers": 17,
      "repos": 58,
      "stars": 11,
-     "forks": 64,
+     "forks": 66,
      "active": 0
     },
     {
@@ -454,35 +454,34 @@
      "active": 18
     }
    ],
-   "repos": 471,
+   "repos": 474,
    "stars": 148,
-   "forks": 212,
+   "forks": 299,
    "followers": 327,
-   "active": 97,
+   "active": 106,
    "people": 21
   },
   "citations": {
-   "total": 21148,
-   "works": 1237,
+   "total": 21294,
+   "works": 1213,
    "people": 27,
    "by_year": {
-    "2017": 477,
-    "2019": 784,
-    "2020": 1268,
-    "2021": 1625,
-    "2022": 1892,
-    "2023": 2124,
-    "2024": 3040,
-    "2025": 3538,
-    "2026": 3528,
+    "2017": 484,
+    "2019": 786,
+    "2020": 1265,
+    "2021": 1642,
+    "2022": 1931,
+    "2023": 2131,
+    "2024": 3013,
+    "2025": 3506,
+    "2026": 3595,
     "1998": 0,
     "2011": 0,
-    "2012": 143,
-    "2013": 240,
-    "2015": 351,
-    "2016": 391,
-    "2018": 615,
-    "2014": 248,
+    "2012": 149,
+    "2013": 248,
+    "2015": 360,
+    "2016": 399,
+    "2018": 616,
     "1973": 0,
     "1974": 0,
     "1976": 0,
@@ -493,7 +492,6 @@
     "1986": 0,
     "1987": 0,
     "1988": 0,
-    "1989": 0,
     "1990": 0,
     "1991": 0,
     "1992": 0,
@@ -506,64 +504,65 @@
     "2000": 0,
     "2001": 0,
     "2002": 0,
+    "2003": 0,
     "2005": 0,
     "2006": 0,
     "2007": 0,
     "2008": 0,
     "2009": 0,
     "2010": 0,
-    "2003": 0,
+    "2014": 247,
     "2004": 0
    },
    "top": [
     {
      "name": "Om Pandey",
-     "cited": 8404,
-     "works": 347
+     "cited": 8621,
+     "works": 359
     },
     {
      "name": "Anibal S. Heinsfeld",
-     "cited": 2607,
+     "cited": 2578,
      "works": 33
     },
     {
      "name": "Bradley Caron",
-     "cited": 1460,
-     "works": 71
+     "cited": 1446,
+     "works": 39
     },
     {
      "name": "Lindsey Kitchell",
-     "cited": 1160,
+     "cited": 1142,
      "works": 75
     },
     {
      "name": "Yiming Qian",
-     "cited": 1140,
+     "cited": 1095,
      "works": 55
     },
     {
      "name": "Daniel N. Bullock",
      "cited": 1005,
-     "works": 73
+     "works": 71
     },
     {
      "name": "Marietjie Botes",
-     "cited": 825,
+     "cited": 857,
      "works": 91
     },
     {
      "name": "Ilaria Sani",
-     "cited": 754,
-     "works": 59
+     "cited": 745,
+     "works": 61
     },
     {
      "name": "Sophia Vinci-Booher",
-     "cited": 639,
+     "cited": 655,
      "works": 77
     },
     {
      "name": "Josiah Leong",
-     "cited": 543,
+     "cited": 535,
      "works": 38
     }
    ]
